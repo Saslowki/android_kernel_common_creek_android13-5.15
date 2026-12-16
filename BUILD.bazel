@@ -203,6 +203,7 @@ define_db845c(
         "drivers/spi/spi-pl022.ko",
         "drivers/spi/spi-qcom-qspi.ko",
         "drivers/spi/spi-qup.ko",
+        "drivers/staging/miev/miev.ko",
         "drivers/spmi/spmi-pmic-arb.ko",
         "drivers/thermal/qcom/lmh.ko",
         "drivers/thermal/qcom/qcom-spmi-adc-tm5.ko",
