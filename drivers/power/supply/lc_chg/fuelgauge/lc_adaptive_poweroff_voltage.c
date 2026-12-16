@@ -83,7 +83,7 @@ int select_poweroff_by_count(int temp, int count_x1000, struct poweroff_voltage_
     int temp_index = 0xFF, i;
     int temp_min, temp_max;
     int count_max_x1000, count_min_x1000;
-    static pre_temp_index = 0xFF;
+    static int pre_temp_index = 0xFF;
     const struct poweroff_voltge_condition_count *count_conds;
     if(pre_temp_index != 0xFF){
         i = pre_temp_index;

@@ -199,7 +199,7 @@ void get_drop_floatvolatge(struct charger_manager *manager)
         int ret = 0;
         union power_supply_propval pval;
         int cycle_count = 0;
-        static last_fv_againg = 0;
+	static int last_fv_againg = 0;
         struct votable	*fv_votable = NULL;
 
         ret = power_supply_get_property(manager->fg_psy, POWER_SUPPLY_PROP_CYCLE_COUNT, &pval);
